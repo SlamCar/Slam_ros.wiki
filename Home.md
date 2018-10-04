@@ -3,7 +3,7 @@
 [前言](https://github.com/SlamCar/Slam_ros/wiki/%E9%A1%B9%E7%9B%AE%E4%BB%8B%E7%BB%8D)
 
 ## 学习资料
-* [SLAM资料](https://github.com/NOT-old-wang/learning_ros/wiki/%E7%9B%B8%E5%85%B3%E5%AD%A6%E4%B9%A0%E8%B5%84%E6%96%99)
+* [相关学习资料](https://github.com/NOT-old-wang/learning_ros/wiki/%E7%9B%B8%E5%85%B3%E5%AD%A6%E4%B9%A0%E8%B5%84%E6%96%99)
 
 ## 整体架构
 
