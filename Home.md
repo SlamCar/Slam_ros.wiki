@@ -16,7 +16,7 @@
 ### 资料[]()
 ### 定位[]()
 ### 导航
-* #### [运动模型](https://github.com/SlamCar/Slam_ros/wiki/%E8%BF%90%E5%8A%A8%E6%A8%A1%E5%9E%8B/_edit)
+* #### [运动模型](https://github.com/SlamCar/Slam_ros/wiki/%E8%BF%90%E5%8A%A8%E6%A8%A1%E5%9E%8B)
 
 ### 调度[]()
 
