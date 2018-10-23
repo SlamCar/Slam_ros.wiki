@@ -9,7 +9,7 @@
 
 * [架构图](https://github.com/SlamCar/Slam_ros/wiki/%E6%95%B4%E4%BD%93%E6%9E%B6%E6%9E%84)
 
-* [通讯协议Protocal](https://github.com/SlamCar/Slam_ros/wiki/%E9%80%9A%E8%AE%AF%E5%8D%8F%E8%AE%AE)
+* [通讯协议](https://github.com/SlamCar/Slam_ros/wiki/%E9%80%9A%E8%AE%AF%E5%8D%8F%E8%AE%AE)
 
 
 ## 算法
