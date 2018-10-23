@@ -21,5 +21,5 @@
 ### 调度[]()
 
 ## 上位机
-* #### [通讯节点]()
+* #### [通讯节点设计](https://github.com/SlamCar/Slam_ros/wiki/%E9%80%9A%E8%AE%AF%E8%8A%82%E7%82%B9)
 ## 下位机
