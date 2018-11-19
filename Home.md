@@ -17,6 +17,8 @@
 ### 定位[]()
 ### 导航
 * #### [运动模型](https://github.com/SlamCar/Slam_ros/wiki/%E8%BF%90%E5%8A%A8%E6%A8%A1%E5%9E%8B)
+* #### [路径跟踪](https://blog.csdn.net/qq_16583687/article/details/52084987)
+
 
 ### 调度[]()
 
